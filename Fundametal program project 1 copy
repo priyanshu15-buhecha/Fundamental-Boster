@@ -1,0 +1,16 @@
+print ("Welcome to the Interactive Personal Data Collector!\n")
+
+name = str (input("Enter your name: "))
+age = int (input("Enter you age: "))
+heigth = float (input("Enter your height: "))
+favorite_number = int (input("Enter your favorite number: "))
+
+print("Name:", name, "(Type:", type(name), ", Memory Address:", id(name), ")")
+print("Age:", age, "(Type:", type(age), ", Memory Address:", id(age), ")")
+print("Height:", heigth, "(Type:", type(heigth), ", Memory Address:", id(heigth), ")")
+print("Favorite Number:", favorite_number, "(Type:", type(favorite_number), ", Memory Address:", id(favorite_number), ")")
+
+birth_year = 2026 - age
+print ("Your birth year is: " + str(birth_year))
+        
+print("\nThank you for using the Personal Data Collector. Goodbye!")
